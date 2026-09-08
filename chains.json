@@ -50,8 +50,20 @@
       "redirectMessage": "",
       "redirectSubmessage": "",
       "redirectDuration": 2
+    },
+    {
+      "id": 1788872135152,
+      "slug": "website",
+      "note": "website",
+      "url": "https://foodsharingfin.github.io/website/",
+      "created": "2026-09-08T12:55:35.152Z",
+      "visits": 0,
+      "redirectMessage": "",
+      "redirectSubmessage": "",
+      "redirectDuration": 2,
+      "updated": "2026-09-08T12:56:31.425Z"
     }
   ],
-  "exported": "2026-09-07T07:54:38.488Z",
+  "exported": "2026-09-08T12:56:46.228Z",
   "version": "1.0"
 }
