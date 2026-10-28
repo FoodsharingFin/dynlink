@@ -44,12 +44,13 @@
       "id": 1787741095762,
       "slug": "nxt_evt",
       "note": "nxt_evt",
-      "url": "https://luma.com/zfpz8bgp",
+      "url": "https://luma.com/r41iv2ia",
       "created": "2026-08-26T10:44:55.762Z",
       "visits": 0,
       "redirectMessage": "",
       "redirectSubmessage": "",
-      "redirectDuration": 2
+      "redirectDuration": 2,
+      "updated": "2026-10-28T06:29:32.151Z"
     },
     {
       "id": 1788872135152,
@@ -64,6 +65,6 @@
       "updated": "2026-09-26T08:27:23.588Z"
     }
   ],
-  "exported": "2026-09-26T08:27:31.737Z",
+  "exported": "2026-10-28T06:30:14.048Z",
   "version": "1.0"
 }
